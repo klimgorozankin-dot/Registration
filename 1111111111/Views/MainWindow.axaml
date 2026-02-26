@@ -1,0 +1,81 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:_1111111111.ViewModels"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="400"
+        x:Class="_1111111111.Views.MainWindow"
+        x:DataType="vm:MainWindowViewModel"
+        Icon="/Assets/avalonia-logo.ico">
+      
+    <Design.DataContext>
+        <!-- This only sets the DataContext for the previewer in an IDE,
+             to set the actual DataContext for runtime, set the DataContext property in code (look at App.axaml.cs) -->
+        <vm:MainWindowViewModel/>
+    </Design.DataContext>
+<StackPanel>
+   
+
+    <TextBlock Margin="3,0"
+               HorizontalAlignment="Left"
+               Name="Text"
+               FontFamily="Default"
+               FontSize="14"
+               FontWeight="Bold"
+               Text="{Binding Greeting1}">
+    </TextBlock>
+
+    <TextBox Margin="3,0"
+             Name="InputName"
+             HorizontalAlignment="Left"
+             FontFamily="Default"
+             Watermark="{Binding waterMarks}"
+             Width="100">
+    </TextBox>
+
+     <TextBlock Text="{Binding Greeting}"
+               FontSize="14"
+               FontWeight="Bold"
+               HorizontalAlignment="Left"
+               Margin="3, 10"
+               VerticalAlignment="Center"></TextBlock>
+
+    <TextBox Margin="3,-10"
+             Name="InputAge"
+             HorizontalAlignment="Left"
+             FontFamily="Default"
+             Watermark="{Binding waterAge}"
+             Width="100">
+    </TextBox>
+
+    <TextBlock Text="{Binding Greeting2}"
+               FontSize="14"
+               FontWeight="Bold"
+               HorizontalAlignment="Left"
+               Margin="140, -38"
+               VerticalAlignment="Center"></TextBlock>
+
+    <TextBox Margin="140,-20, 10, 20"
+             Name="Inputdata"
+             HorizontalAlignment="Left"
+             FontFamily="Default"
+             Watermark="{Binding waterData}"
+             Width="180">
+    </TextBox>
+
+    <TextBlock Margin="110,60"
+               HorizontalAlignment="Right"
+               Name="GreetingText"
+               FontFamily="Default"
+               FontSize="14"
+               FontWeight="Bold">
+    </TextBlock>
+
+        <Button Name="SendText"
+            HorizontalAlignment="Left"
+            FontSize="14"
+            FontFamily="Default"
+            Content="{Binding Buttons}"
+            Margin="40,-140, 0, 110"/>
+</StackPanel>
+    </Window>
